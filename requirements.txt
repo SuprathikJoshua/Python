@@ -1,3 +1,0 @@
-// We write all the dependencies in requirements.txt file. This file is used to install all the required packages for the project.
-// Command - pip install -r requirements.txt
-// * Old way of installing packages 
